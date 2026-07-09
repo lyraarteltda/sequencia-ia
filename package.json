@@ -1,0 +1,13 @@
+{
+  "name": "sequencia-ia",
+  "version": "1.0.0",
+  "description": "Estúdio de sequências de e-mail para funis — gere fluxos completos prontos para importar: boas-vindas, nutrição, lançamento, carrinho abandonado, reengajamento e pós-venda.",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "lint": "echo 'No linter configured — static HTML project'"
+  },
+  "keywords": ["maestria-da-ia", "community-tool", "byok"],
+  "author": "APP-BUILDER-01",
+  "license": "UNLICENSED"
+}
